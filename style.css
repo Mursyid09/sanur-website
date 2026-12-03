@@ -316,3 +316,64 @@ button { font: inherit; }
     bottom: 15px;
   }
 }
+
+
+/* PERBAIKAN FOTO UNTUK TAMPILAN HP */
+@media (max-width: 760px) {
+
+  /* Foto utama / Hero */
+  .hero-photo-wrap {
+    width: 100%;
+    height: auto;
+    margin: 35px auto 0;
+    overflow: visible;
+  }
+
+  .hero-photo {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    transform: none;
+  }
+
+  /* Foto bagian About */
+  .about-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 80px 80px 18px 18px;
+  }
+
+  /* Foto dokumentasi */
+  .slider-container {
+    height: auto;
+    overflow: hidden;
+  }
+
+  .slider-track {
+    height: auto;
+  }
+
+  .slide {
+    height: auto;
+  }
+
+  .slide img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  /* Foto dokumentasi jika menggunakan class ini */
+  .documentation-image {
+    height: auto;
+  }
+
+  .documentation-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
