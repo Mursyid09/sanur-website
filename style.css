@@ -324,17 +324,19 @@ button { font: inherit; }
   /* Foto utama / Hero */
   .hero-photo-wrap {
     width: 100%;
+    max-width: 520px;
     height: auto;
     margin: 35px auto 0;
     overflow: visible;
   }
 
   .hero-photo {
+    display: block;
     width: 100%;
     height: auto;
     object-fit: contain;
     object-position: center;
-    transform: none;
+    transform: scale(1.08);
   }
 
   /* Foto bagian About */
