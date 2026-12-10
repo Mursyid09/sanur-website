@@ -131,3 +131,30 @@ sliderTrack.addEventListener("touchend", (event) => {
 // Tampilkan foto pertama
 showSlide(0);
 
+// CONTACT POPUP
+
+const contactToggle = document.getElementById("contactToggle");
+const contactPopup = document.getElementById("contactPopup");
+const contactClose = document.getElementById("contactClose");
+
+contactToggle.addEventListener("click", () => {
+  contactPopup.classList.add("active");
+});
+
+contactClose.addEventListener("click", () => {
+  contactPopup.classList.remove("active");
+});
+
+// Tutup popup jika area luar kotak diklik
+contactPopup.addEventListener("click", (e) => {
+  if (e.target === contactPopup) {
+    contactPopup.classList.remove("active");
+  }
+});
+
+// Tutup popup dengan tombol Escape
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    contactPopup.classList.remove("active");
+  }
+});
