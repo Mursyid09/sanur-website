@@ -75,7 +75,14 @@ button { font: inherit; }
 .tiny-star { color: var(--blue); font-size: 48px; }
 .outline-button { border: 1px solid var(--navy); white-space: nowrap; }
 .outline-button span { color: var(--blue-deep); font-size: 17px; }
-.vision { position: relative; padding: 100px 8%; background: url('assets/vision-background.png') center/cover no-repeat; }
+.vision {
+  background: linear-gradient(
+    120deg,
+    #08a9e5 0%,
+    #73d5f2 55%,
+    #ffffff 100%
+  );
+}
 .vision-overlay { position: absolute; inset: 0; background: linear-gradient(180deg,rgba(225,249,255,.88),rgba(0,143,200,.83)); }
 .vision-content { position: relative; z-index: 1; max-width: 900px; margin: auto; }
 .section-kicker.light { color: #fff; text-align: center; }
